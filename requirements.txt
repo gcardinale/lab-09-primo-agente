@@ -1,0 +1,2 @@
+# Questo lab usa solo la libreria standard di Python: nessuna dipendenza esterna.
+# Richiede però Ollama installato e in esecuzione (https://ollama.com).

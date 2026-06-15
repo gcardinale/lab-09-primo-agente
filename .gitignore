@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Segreti / ambiente locale
+.env
+
+# Sistema / editor
+.DS_Store
+.vscode/
